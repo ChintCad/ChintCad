@@ -3,7 +3,7 @@
 const repo = "mengchangma/app-releases";
 const api = "https://api.github.com/repos/" + repo + "/releases/latest";
 const originBase = "https://github.com/" + repo + "/releases/download/";
-const proxy = "https://gh-proxy.com/";
+const proxy = "https://gh-proxy.org/";
 const message = document.getElementById("status");
 
 async function getRelease(base) {
