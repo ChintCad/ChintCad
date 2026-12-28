@@ -1,0 +1,20 @@
+# Release assets belong in GitHub Releases.
+*.exe
+*.msi
+*.msix
+*.dmg
+*.pkg
+*.apk
+*.aab
+*.AppImage
+*.deb
+*.rpm
+*.7z
+*.tar.gz
+*.zip
+*.pfx
+*.pem
+*.key
+.env*
+dist/
+node_modules/
