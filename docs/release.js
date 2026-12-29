@@ -2,7 +2,8 @@
 
 // The two permanent links also work without JavaScript or access to the API.
 async function showReleaseDetails() {
-  const response = await fetch("https://api.github.com/repos/mengchangma/ChintCad/releases/latest", {
+  // The repository ID stays the same when the owner or name changes.
+  const response = await fetch("https://api.github.com/repositories/1514999329/releases/latest", {
     credentials: "omit",
     redirect: "error",
     cache: "no-store",
