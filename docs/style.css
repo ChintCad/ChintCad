@@ -41,6 +41,7 @@ article { margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--line)
 .file strong { display: block; }
 .file span, details, footer { color: var(--muted); font-size: 13px; }
 .actions { flex: none; gap: 9px; }
+.actions[hidden] { display: none; }
 .actions a { border-radius: 9px; border: 1px solid #b4ccc0; padding: 10px 16px; text-align: center; font-size: 14px; }
 .actions a:first-child { color: white; background: var(--green); border-color: var(--green); }
 .actions a:hover { text-decoration: none; background: #eaf4ef; }
